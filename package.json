@@ -2,9 +2,10 @@
   "name": "testecadastro",
   "version": "1.0.0",
   "scripts": {
-    "start": "serve ."
+    "start": "node server.js"
   },
   "dependencies": {
-    "serve": "^14.0.0"
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
   }
 }
